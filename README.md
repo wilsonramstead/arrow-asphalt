@@ -13,7 +13,7 @@ A single-page demo site built for **Arrow Asphalt**, an owner-run asphalt contra
 - **Services:** sealcoating · asphalt driveways · parking lots & HOA · repairs, patching & crack sealing
 
 ## Design (Tier 1 — Clean Slate)
-- **Fonts:** Londrina Solid (bold poster/road-sign display) + Noto Sans Mono (technical mono body), via Google Fonts — industrial road-work feel.
+- **Fonts:** Oswald (industrial condensed display) + Inter (clean sans body), via Google Fonts — rugged, no-nonsense paving feel.
 - **Palette:** asphalt black, road-stripe yellow, concrete gray.
 - **Layout:** sticky header (call CTA flush right, icon-only ≤600px, hamburger mobile nav), full-bleed hero over a sealcoating crew with a slow Ken Burns settle, asphalt trust strip, four service cards, a "why they keep calling Arrow" feature band (owner on every job), a pull quote, three real Google reviews, a free-estimates / service-area block, and an asphalt CTA band.
 - Scroll reveals use the finalized recipe (translateY + scale + blur, .8s ease, IntersectionObserver rootMargin bottom +12%), all gated behind `prefers-reduced-motion`.
